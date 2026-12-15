@@ -1,7 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 
 :root {
-    --dark-background: rgb(20,30,40)
+    --dark-background: rgb(20, 30, 40);
+    --light-background: rgb(30, 40, 50);
+    --white: rgb(255, 255, 255);
+    --black: rgb(0, 0, 0);
 }
 
 * {
@@ -20,3 +23,7 @@ body {
     background-color: var(--dark-background);
 }
 
+a {
+    text-decoration: none;
+    color: var(--black);
+}
