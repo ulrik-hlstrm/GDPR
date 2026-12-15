@@ -28,3 +28,33 @@ a {
     text-decoration: none;
     color: inherit;
 }
+
+header {
+    width: 100%;
+    background-color: var(--white);
+}
+
+nav {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.links {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+}
+
+section {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+    background-color: var(--white);
+    margin-top: 50px;
+}
